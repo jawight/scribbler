@@ -1,0 +1,23 @@
+.build/
+.DS_Store
+/target/
+/.env
+
+# Craft Anything
+*.log
+craft.json
+feed.json
+usage.json 
+shots/
+reports/
+investigation.cany/
+inbox/
+features/
+checks/
+macos/
+pinned/
+
+# Codex
+.codex/agents/
+capture/
+attachments/

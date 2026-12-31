@@ -1,0 +1,11 @@
+Create and open projects
+Choose New Project to save a project to disk. Open Project and Recent Projects let you pick up existing work. Use Project → Preferences to control reopening on launch and how often Scribbler saves edits.
+
+Organize your work
+The Binder is the project tree beside the editor. Draft holds the material you plan to compile. Research can hold source material and notes. Drag items in the Binder to arrange them. The Inspector shows details such as notes and metadata for the active document.
+
+Work with two documents
+Use the split controls to open a second editor. Click the editor you want to work in, then select an item in the Binder. Use the Inspector to view notes for the active editor.
+
+Compile a draft
+Choose Compile, select the draft material to include, and choose an output format. Compile writes a separate file so you can keep working in your project.

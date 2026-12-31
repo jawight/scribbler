@@ -1,0 +1,7 @@
+{
+  "name": "scribbler-release-tools",
+  "private": true,
+  "scripts": {
+    "release:windows": "python3 scripts/windows-tester-release.py workflow"
+  }
+}

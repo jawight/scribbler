@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE dictionary SYSTEM "file://localhost/System/Library/DTDs/sdef.dtd">
+<dictionary title="Scribbler">
+    <suite name="Scribbler Suite" code="Sbrl" description="Read the active Scribbler project.">
+        <command name="active project title" code="SbrlPRTL" description="Return the title shown in the active project window.">
+            <result type="text" description="The title of the active project."/>
+        </command>
+    </suite>
+</dictionary>

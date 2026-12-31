@@ -1,0 +1,16 @@
+## Start here
+This is your practice project. Choose the other lessons in the Binder on the left. You can change their text, move items, and save the result. Help → Interactive Tutorial brings you back to this copy.
+
+## Write a paragraph
+A ferry pulled away from the dock before Mira could finish her letter.
+
+Continue the story here. Try adding one paragraph, then save from the Project menu. Switch to another Binder item and back to see your edit.
+
+## Arrange the draft
+Drag this lesson above Write a paragraph in the Binder. The order in the Binder also gives you a starting order when you compile the draft. Try moving it back.
+
+## Read alongside your draft
+Open a split editor and select Write a paragraph in one pane. Click the other pane and use the Binder to open this lesson. Open the Inspector and try adding a document note to one of the lessons.
+
+## Make an export
+Open Compile, choose the draft documents you want, and export them to a separate file. Open that file to see how the Binder order carried through.

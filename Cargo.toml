@@ -1,0 +1,40 @@
+[package]
+name = "scribbler"
+version = "0.1.0"
+edition = "2024"
+description = "Scribbler is a writing and story-planning app in active development. Breaking changes are expected, and updates may make existing projects incompatible."
+
+[dependencies]
+base64 = "0.22"
+crc32fast = "1"
+roxmltree = "0.21"
+quick-xml = "0.41"
+plist = { version = "1.10", default-features = false, features = ["enable_unstable_features_that_may_break_with_minor_version_bumps"] }
+encoding_rs = "0.8"
+scraper = { version = "0.26", default-features = false }
+url = "2"
+eframe = { version = "0.34", default-features = false, features = ["default_fonts", "glow"] }
+rfd = "0.17"
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg"] }
+semver = "1"
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10.9"
+time = { version = "0.3", features = ["macros", "parsing"] }
+uuid = { version = "1", features = ["serde", "v4"] }
+unicode-normalization = "0.1.26"
+unicode-properties = { version = "0.1.5", default-features = false, features = ["general-category"] }
+unicode-segmentation = "1.14"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+winit = { version = "0.30", default-features = false }
+eframe = { version = "0.34", default-features = false, features = ["accesskit"] }
+block2 = "0.6"
+objc2 = "0.6.5"
+objc2-app-kit = { version = "0.3.2", default-features = false, features = ["NSAccessibility", "NSApplication", "NSEvent", "NSMenu", "NSMenuItem", "NSPanel", "NSPasteboard", "NSResponder", "NSSpellChecker", "NSWindow", "NSWorkspace"] }
+objc2-foundation = { version = "0.3.2", default-features = false, features = ["std", "NSCalendar", "NSCharacterSet", "NSAppleEventDescriptor", "NSAppleEventManager", "NSArray", "NSValue", "NSURL", "NSDate", "NSDateFormatter", "NSFormatter", "NSLocale", "NSNumberFormatter", "NSTimeZone", "NSPathUtilities", "NSNotification", "NSString"] }
+
+[patch.crates-io]
+eframe = { path = "vendor/eframe" }
+egui = { path = "vendor/egui" }
+epaint = { path = "vendor/epaint" }
