@@ -1,5 +1,5 @@
 Create and open projects
-Choose New Project to save a project to disk. Open Project and Recent Projects let you pick up existing work. Use Project → Preferences to control reopening on launch and how often Scribbler saves edits.
+Choose New Project to save a project to disk. Open Project and Recent Projects let you pick up existing work. Use Settings on macOS or Project → Preferences on Windows to control reopening on launch and how often Scribbler saves edits.
 
 Organize your work
 The Binder is the project tree beside the editor. Draft holds the material you plan to compile. Research can hold source material and notes. Drag items in the Binder to arrange them. The Inspector shows details such as notes and metadata for the active document.
@@ -9,3 +9,6 @@ Use the split controls to open a second editor. Click the editor you want to wor
 
 Compile a draft
 Choose Compile, select the draft material to include, and choose an output format. Compile writes a separate file so you can keep working in your project.
+
+Back up and recover
+After saving, choose Back Up → Back Up Now from File on macOS or Project on Windows. To reopen a backup as a separate project, choose Recover Backup…, select Recover Copy…, and save to a new .scbr file.

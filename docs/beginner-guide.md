@@ -2,12 +2,13 @@
 
 Create a short draft, put its scenes in order, and export a file you can
 share. To practice in an example project first, choose **Help → Interactive
-Tutorial**.
+Tutorial**. If Scribbler isn't installed yet, see [Install and open
+Scribbler](install.md).
 
 ## 1. Create a project
 
-Choose **Project → New Project…** or use **New Project…** on the welcome
-screen. Give the project a name and save it somewhere you can find again.
+Choose **New Project…** on the welcome screen. You can also find it in
+**File** on macOS or **Project** on Windows. Give the project a name and save it somewhere you can find again.
 Scribbler projects use the `.scbr` extension. To continue later, use
 **Open Project** or **Recent Projects**.
 
@@ -27,7 +28,7 @@ pane, and select the research document in the Binder.
 ## 3. Arrange and save
 
 Drag *The Crossing* above *The Letter* in the Binder. This changes their
-starting order in Compile. Save from the **Project** menu. Close and reopen
+starting order in Compile. Choose **Save** from **File** on macOS or **Project** on Windows. Close and reopen
 your project to confirm that your text and Binder order are there.
 
 ## 4. Export with Compile
@@ -45,4 +46,5 @@ selected writing, so you can export again whenever you need a new draft.
 
 Try the Timeline or Outline when you want to plan and link scenes before
 writing them. Use the Story Bible to keep character and place details
-consistent. Keep a backup of your project before upgrading Scribbler.
+consistent. Keep a [backup of your project](projects-and-recovery.md) before upgrading Scribbler.
+See all [user guides](README.md).

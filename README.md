@@ -23,7 +23,8 @@ research, plan scenes, and assemble the manuscript when it's ready to share.
 Open Scribbler and choose **Help → Interactive Tutorial** to practice in a
 sample project, or follow the [Beginner guide](docs/beginner-guide.md) to
 create your first `.scbr` project. [GitHub Releases](https://github.com/jawight/scribbler/releases)
-lists available downloads.
+lists available downloads. See [installation and first launch](docs/install.md)
+for platform-specific steps, or browse the [user guides](docs/README.md).
 
 Scribbler is in active development. Updates may change behavior or project
 compatibility. Keep a backup before opening important work in a newer build.
