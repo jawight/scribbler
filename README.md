@@ -97,3 +97,9 @@ draft in GitHub before retrying. Coordinate one operator per tag and leave
 the local artifacts and draft assets untouched during publication. Keep GitHub
 credentials in the CLI's credential store. Published prereleases in public
 repositories are public. Testers need read access to download private releases.
+
+## License
+
+Scribbler is dual-licensed under [MIT](LICENSE-MIT) or
+[Apache-2.0](LICENSE-APACHE), at your option. See [NOTICE](NOTICE) for the
+license scope and bundled third-party material.

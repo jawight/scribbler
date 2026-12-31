@@ -21,6 +21,15 @@ install -m 644 resources/help/Tutorial.txt "$app/Contents/Resources/Tutorial.txt
 install -m 644 resources/fonts/NotoEmoji-OFL.txt "$app/Contents/Resources/NotoEmoji-OFL.txt"
 install -m 644 resources/icons/lucide/LICENSE.txt "$app/Contents/Resources/Lucide-LICENSE.txt"
 install -m 644 resources/icons/Scribbler.icns "$app/Contents/Resources/Scribbler.icns"
+resources="$app/Contents/Resources"
+install -m 644 LICENSE-MIT LICENSE-APACHE NOTICE "$resources/"
+mkdir -p "$resources/licenses/egui-default-fonts"
+install -m 644 licenses/egui-default-fonts/*.txt "$resources/licenses/egui-default-fonts/"
+for crate in eframe egui epaint unicode-bidi; do
+    destination="$resources/licenses/vendor/$crate"
+    mkdir -p "$destination"
+    install -m 644 "vendor/$crate/LICENSE-MIT" "vendor/$crate/LICENSE-APACHE" "$destination/"
+done
 cat > "$app/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">

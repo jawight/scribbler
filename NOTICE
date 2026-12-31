@@ -1,0 +1,22 @@
+Scribbler
+Copyright (c) 2026 Scribbler contributors.
+
+Scribbler's original software and documentation are available under the MIT
+License or the Apache License, Version 2.0, at your option. See LICENSE-MIT
+and LICENSE-APACHE.
+
+The Scribbler name and app artwork are outside this license grant. The app
+artwork is in resources/icons/Scribbler.png and resources/icons/Scribbler.icns.
+
+Third-party material
+
+- Noto Emoji (resources/fonts/NotoEmoji.ttf) is under the SIL Open Font License
+  1.1. See resources/fonts/NotoEmoji-OFL.txt.
+- The toolbar sprites in resources/icons/lucide/ use Lucide and Feather icons
+  under the ISC and MIT licenses. See resources/icons/lucide/LICENSE.txt.
+- The egui default fonts from epaint_default_fonts 0.34.3 retain their upstream
+  terms. Noto Emoji uses the SIL Open Font License 1.1, Ubuntu Light uses the
+  Ubuntu Font Licence 1.0, Hack includes MIT, public-domain DejaVu and Bitstream
+  Vera terms, and emoji-icon-font uses MIT. See licenses/egui-default-fonts/.
+- The vendored eframe, egui, epaint, and unicode-bidi sources retain their
+  upstream MIT or Apache-2.0 terms. See the license files in each vendor directory.

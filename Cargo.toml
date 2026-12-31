@@ -2,6 +2,7 @@
 name = "scribbler"
 version = "0.1.0"
 edition = "2024"
+license = "MIT OR Apache-2.0"
 description = "Scribbler is a writing and story-planning app in active development. Breaking changes are expected, and updates may make existing projects incompatible."
 
 [dependencies]

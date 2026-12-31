@@ -17,7 +17,12 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parent.parent
 TARGET = "x86_64-pc-windows-msvc"
+PROJECT_LICENSES = ("LICENSE-MIT", "LICENSE-APACHE", "NOTICE")
 NOTICES = (
+    "licenses/egui-default-fonts/Hack-Regular.txt",
+    "licenses/egui-default-fonts/OFL.txt",
+    "licenses/egui-default-fonts/UFL.txt",
+    "licenses/egui-default-fonts/emoji-icon-font-mit-license.txt",
     "resources/fonts/NotoEmoji-OFL.txt",
     "resources/icons/lucide/LICENSE.txt",
     "vendor/eframe/LICENSE-APACHE",
@@ -90,8 +95,11 @@ def build(args):
         with zipfile.ZipFile(work / archive, "x", zipfile.ZIP_DEFLATED) as package:
             package.write(target / TARGET / "release/scribbler.exe", "Scribbler.exe")
             package.writestr("build.json", json.dumps(metadata, indent=2) + "\n")
+            for license_file in PROJECT_LICENSES:
+                package.write(source / license_file, license_file)
             for notice in NOTICES:
-                package.write(source / notice, f"licenses/{notice}")
+                archive_path = notice if notice.startswith("licenses/") else f"licenses/{notice}"
+                package.write(source / notice, archive_path)
         hash_line = f"{digest(work / archive)}  {archive}\n"
 
         directory.mkdir(parents=True, exist_ok=False)
